@@ -49,9 +49,18 @@ class Quiz {
         var answered: Int = 3
     }
 }
+val Quiz.StudentProgress.progressText: String
+    get() = "${answered} of ${total} answered"
+
+fun Quiz.StudentProgress.printProgressBar() {
+    repeat(Quiz.answered) {print("▓")}
+    repeat(Quiz.total - Quiz.answered) {print("▒")}
+    println()
+    println(Quiz.progressText)
+}
 fun main() {
-
-
+    println(Quiz.progressText)
+    Quiz.printProgressBar()
 //    println(question1.toString())
 //    println(question2.toString())
 //    println(question3.toString())
