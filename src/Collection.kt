@@ -23,5 +23,24 @@ fun main() {
 //    println(solarSystem[5])
 //    println(solarSystem[6])
 //    println(solarSystem[7])
-    println(newSolarSystem[8])
+//    println(newSolarSystem[8])
+    val solarSystem = mutableListOf(
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune",)
+    println(solarSystem.size)
+    solarSystem.add("Pluto")
+    solarSystem.add(3, "Theia")
+
+    solarSystem.removeAt(9)
+    println(solarSystem.contains("Pluto"))
+
+    for (planet in solarSystem) {
+        println(planet)
+    }
 }
