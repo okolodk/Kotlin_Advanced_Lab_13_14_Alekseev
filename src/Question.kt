@@ -39,7 +39,28 @@ class Quiz : ProgressPrintable {
         println()
         println(progressText)
     }
+    fun printQuiz() {
+        question1.let {
+            println(it.questionText)
+            println(it.answer)
+            println(it.difficulty)
+        }
+        println()
 
+        question2.let {
+            println(it.questionText)
+            println(it.answer)
+            println(it.difficulty)
+        }
+        println()
+
+        question3.let {
+            println(it.questionText)
+            println(it.answer)
+            println(it.difficulty)
+        }
+        println()
+    }
     val question1 = Question<String>(
         questionText = "Речка спятила с ума — По домам пошла сама. ___",
         answer = "водопровод",
@@ -63,10 +84,11 @@ class Quiz : ProgressPrintable {
     }
 }
 fun main() {
-    Quiz().printProgressBar()
+//    Quiz().printProgressBar()
 //    println(question1.toString())
 //    println(question2.toString())
 //    println(question3.toString())
 
-    println("${Quiz.answered} of ${Quiz.total} answered")
+//    println("${Quiz.answered} of ${Quiz.total} answered")
+    Quiz().apply { printQuiz()}
 }
